@@ -1,0 +1,616 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCare + | Tu Clínica Veterinaria de Confianza 🐾</title>
+    <!-- Bootstrap 5.3.0 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6.0 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Arial&display=swap" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">VETCARE <i class="fas fa-paw"></i></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Clientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee');">
+            <div class="container h-100 d-flex flex-column justify-content-center align-items-center text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Cuidamos a tus mejores amigos 🐶🐱</h1>
+                <p class="lead mb-4">Salud, bienestar y amor para tus mascotas en un solo lugar con profesionales certificados.</p>
+                <a href="#contacto" class="btn btn-cta btn-lg px-5 py-3 shadow-lg">AGENDAR CITA AHORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" class="card-img-top" alt="Consulta">
+                        <div class="card-body text-center">
+                            <i class="fas fa-stethoscope fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Consulta General</h5>
+                            <p class="card-text">Revisiones completas para asegurar que tu mascota esté siempre sana y activa.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" class="card-img-top" alt="Cirugía">
+                        <div class="card-body text-center">
+                            <i class="fas fa-briefcase-medical fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Cirugías</h5>
+                            <p class="card-text">Instalaciones de vanguardia para procedimientos quirúrgicos seguros y eficaces.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" class="card-img-top" alt="Peluquería">
+                        <div class="card-body text-center">
+                            <i class="fas fa-cut fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Peluquería</h5>
+                            <p class="card-text">Estética canina y felina para que luzcan increíbles y se sientan frescos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Equipo -->
+    <section id="equipo" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Nuestro Equipo Médico</h2>
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/women/45.jpg" class="team-img mb-3" alt="Ana López">
+                    <h4>Dra. Ana López</h4>
+                    <p class="text-secondary-color fw-bold">Cirujana Especialista</p>
+                    <p>Más de 10 años de experiencia en cirugías de tejidos blandos.</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" class="team-img mb-3" alt="Carlos Méndez">
+                    <h4>Dr. Carlos Méndez</h4>
+                    <p class="text-secondary-color fw-bold">Cardiólogo Veterinario</p>
+                    <p>Especialista en cuidado crítico y salud cardiovascular animal.</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" class="team-img mb-3" alt="Laura Gómez">
+                    <h4>Dra. Laura Gómez</h4>
+                    <p class="text-secondary-color fw-bold">Dermatóloga</p>
+                    <p>Experta en alergias y tratamientos de piel para mascotas exóticas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="py-5 bg-dark text-white overflow-hidden">
+        <div class="container">
+            <h2 class="text-center mb-5">Lo que dicen nuestros clientes</h2>
+            <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner p-4">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <!-- Card Testimonio Individual -->
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/1.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Juan Pérez</h6>
+                                    <p class="small">"Excelente trato 🐶"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/2.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Maria Sosa</h6>
+                                    <p class="small">"Muy profesionales 🐱"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/3.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Luis Rivas</h6>
+                                    <p class="small">"La mejor clínica 🐾"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/4.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Ana Duarte</h6>
+                                    <p class="small">"Precios justos ❤️"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/5.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Pedro Diaz</h6>
+                                    <p class="small">"Rápidos y amables 🦜"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/6.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Carla Ruiz</h6>
+                                    <p class="small">"Amor por los animales ✨"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/7.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Marcos Soler</h6>
+                                    <p class="small">"¡Recomendados! 👍"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/8.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Elena Cruz</h6>
+                                    <p class="small">"Muy limpio todo ⭐"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row g-4 d-flex justify-content-center">
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/9.jpg" class="user-img mb-3" alt="User">
+                                    <h6>José Mejía</h6>
+                                    <p class="small">"Excelencia médica 🩺"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/10.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Rosa Peña</h6>
+                                    <p class="small">"Mis gatos felices 😻"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controles fuera del grupo -->
+                <button class="carousel-control-prev custom-control" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="prev">
+                    <i class="fas fa-chevron-left fa-2x"></i>
+                </button>
+                <button class="carousel-control-next custom-control" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="next">
+                    <i class="fas fa-chevron-right fa-2x"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Contáctanos</h2>
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <div class="contact-info-card p-4 shadow h-100">
+                        <h4>¡Estamos para ayudarte!</h4>
+                        <p class="fs-4 text-primary-color mt-4"><i class="fas fa-phone-alt"></i> (809) 555-0123</p>
+                        <p class="small">Santo Domingo, República Dominicana</p>
+                        <hr>
+                        <a href="https://wa.me/18095550123" target="_blank" class="btn btn-whatsapp w-100 py-3">
+                            <i class="fab fa-whatsapp"></i> HABLAR POR WHATSAPP
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <form id="contactForm" class="p-4 shadow border rounded bg-white">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre Completo</label>
+                            <input type="text" id="nombre" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Correo Electrónico</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-cta w-100 py-3">ENVIAR CORREO 📧</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container text-center">
+            <div class="social-icons mb-4">
+                <a href="#" class="mx-2"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-youtube fa-2x"></i></a>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> Av. Winston Churchill, Santo Domingo, RD</p>
+            <p><i class="fas fa-clock"></i> Lunes - Viernes: 8:00 AM - 8:00 PM | Sábados: 9:00 AM - 3:00 PM</p>
+            <hr class="bg-light">
+            <p class="mb-0">&copy; 2024 VetCare +. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmación -->
+    <div class="modal fade" id="modalConfirmacion" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">¡Envío en Proceso! 🚀</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <i class="fas fa-check-circle fa-4x text-success mb-3"></i>
+                    <p>Estamos abriendo tu aplicación de correo. Por favor, completa el envío del mensaje. ¡Hablamos pronto! 🐾✨</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCare + | Tu Clínica Veterinaria de Confianza 🐾</title>
+    <!-- Bootstrap 5.3.0 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6.0 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Arial&display=swap" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">VETCARE <i class="fas fa-paw"></i></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Clientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee');">
+            <div class="container h-100 d-flex flex-column justify-content-center align-items-center text-center text-white">
+                <h1 class="display-3 fw-bold mb-3">Cuidamos a tus mejores amigos 🐶🐱</h1>
+                <p class="lead mb-4">Salud, bienestar y amor para tus mascotas en un solo lugar con profesionales certificados.</p>
+                <a href="#contacto" class="btn btn-cta btn-lg px-5 py-3 shadow-lg">AGENDAR CITA AHORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" class="card-img-top" alt="Consulta">
+                        <div class="card-body text-center">
+                            <i class="fas fa-stethoscope fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Consulta General</h5>
+                            <p class="card-text">Revisiones completas para asegurar que tu mascota esté siempre sana y activa.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" class="card-img-top" alt="Cirugía">
+                        <div class="card-body text-center">
+                            <i class="fas fa-briefcase-medical fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Cirugías</h5>
+                            <p class="card-text">Instalaciones de vanguardia para procedimientos quirúrgicos seguros y eficaces.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 service-card">
+                        <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" class="card-img-top" alt="Peluquería">
+                        <div class="card-body text-center">
+                            <i class="fas fa-cut fa-3x mb-3 text-secondary-color"></i>
+                            <h5 class="card-title">Peluquería</h5>
+                            <p class="card-text">Estética canina y felina para que luzcan increíbles y se sientan frescos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Equipo -->
+    <section id="equipo" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Nuestro Equipo Médico</h2>
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/women/45.jpg" class="team-img mb-3" alt="Ana López">
+                    <h4>Dra. Ana López</h4>
+                    <p class="text-secondary-color fw-bold">Cirujana Especialista</p>
+                    <p>Más de 10 años de experiencia en cirugías de tejidos blandos.</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" class="team-img mb-3" alt="Carlos Méndez">
+                    <h4>Dr. Carlos Méndez</h4>
+                    <p class="text-secondary-color fw-bold">Cardiólogo Veterinario</p>
+                    <p>Especialista en cuidado crítico y salud cardiovascular animal.</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" class="team-img mb-3" alt="Laura Gómez">
+                    <h4>Dra. Laura Gómez</h4>
+                    <p class="text-secondary-color fw-bold">Dermatóloga</p>
+                    <p>Experta en alergias y tratamientos de piel para mascotas exóticas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="py-5 bg-dark text-white overflow-hidden">
+        <div class="container">
+            <h2 class="text-center mb-5">Lo que dicen nuestros clientes</h2>
+            <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner p-4">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row g-4">
+                            <!-- Card Testimonio Individual -->
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/1.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Juan Pérez</h6>
+                                    <p class="small">"Excelente trato 🐶"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/2.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Maria Sosa</h6>
+                                    <p class="small">"Muy profesionales 🐱"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/3.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Luis Rivas</h6>
+                                    <p class="small">"La mejor clínica 🐾"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/4.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Ana Duarte</h6>
+                                    <p class="small">"Precios justos ❤️"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row g-4">
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/5.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Pedro Diaz</h6>
+                                    <p class="small">"Rápidos y amables 🦜"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/6.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Carla Ruiz</h6>
+                                    <p class="small">"Amor por los animales ✨"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/7.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Marcos Soler</h6>
+                                    <p class="small">"¡Recomendados! 👍"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/8.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Elena Cruz</h6>
+                                    <p class="small">"Muy limpio todo ⭐"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="row g-4 d-flex justify-content-center">
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/men/9.jpg" class="user-img mb-3" alt="User">
+                                    <h6>José Mejía</h6>
+                                    <p class="small">"Excelencia médica 🩺"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="testimonio-card text-center p-3">
+                                    <img src="https://randomuser.me/api/portraits/women/10.jpg" class="user-img mb-3" alt="User">
+                                    <h6>Rosa Peña</h6>
+                                    <p class="small">"Mis gatos felices 😻"</p>
+                                    <div class="stars text-warning"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controles fuera del grupo -->
+                <button class="carousel-control-prev custom-control" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="prev">
+                    <i class="fas fa-chevron-left fa-2x"></i>
+                </button>
+                <button class="carousel-control-next custom-control" type="button" data-bs-target="#carouselTestimonios" data-bs-slide="next">
+                    <i class="fas fa-chevron-right fa-2x"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Contáctanos</h2>
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <div class="contact-info-card p-4 shadow h-100">
+                        <h4>¡Estamos para ayudarte!</h4>
+                        <p class="fs-4 text-primary-color mt-4"><i class="fas fa-phone-alt"></i> (809) 555-0123</p>
+                        <p class="small">Santo Domingo, República Dominicana</p>
+                        <hr>
+                        <a href="https://wa.me/18095550123" target="_blank" class="btn btn-whatsapp w-100 py-3">
+                            <i class="fab fa-whatsapp"></i> HABLAR POR WHATSAPP
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <form id="contactForm" class="p-4 shadow border rounded bg-white">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre Completo</label>
+                            <input type="text" id="nombre" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Correo Electrónico</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-cta w-100 py-3">ENVIAR CORREO 📧</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container text-center">
+            <div class="social-icons mb-4">
+                <a href="#" class="mx-2"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="#" class="mx-2"><i class="fab fa-youtube fa-2x"></i></a>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> Av. Winston Churchill, Santo Domingo, RD</p>
+            <p><i class="fas fa-clock"></i> Lunes - Viernes: 8:00 AM - 8:00 PM | Sábados: 9:00 AM - 3:00 PM</p>
+            <hr class="bg-light">
+            <p class="mb-0">&copy; 2024 VetCare +. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmación -->
+    <div class="modal fade" id="modalConfirmacion" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">¡Envío en Proceso! 🚀</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <i class="fas fa-check-circle fa-4x text-success mb-3"></i>
+                    <p>Estamos abriendo tu aplicación de correo. Por favor, completa el envío del mensaje. ¡Hablamos pronto! 🐾✨</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

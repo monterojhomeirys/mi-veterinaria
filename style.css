@@ -1,0 +1,148 @@
+﻿/* Variables de Color */
+:root {
+    --primary-color: #2C3E50;
+    --secondary-color: #18BC9C;
+    --accent-color: #F39C12;
+    --white: #ffffff;
+}
+
+/* Globales */
+body {
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+    color: var(--primary-color);
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--primary-color);
+}
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Sección Hero */
+.hero-banner {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Botones */
+.btn-cta {
+    background-color: var(--secondary-color);
+    color: white;
+    font-weight: bold;
+    border: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.btn-cta:hover {
+    background-color: #128f76;
+    transform: scale(1.05);
+    color: white;
+}
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    font-weight: bold;
+}
+
+/* Cards de Servicios */
+.service-card {
+    border: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Equipo */
+.team-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--secondary-color);
+}
+
+/* Testimonios y Efectos Animados */
+.testimonio-card {
+    background: #1a252f;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    padding: 2px; /* Espacio para el borde animado */
+}
+
+/* Borde Arcoíris Animado */
+.testimonio-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(red, yellow, lime, aqua, blue, magenta, red);
+    animation: rotate 4s linear infinite;
+    z-index: -2;
+}
+.testimonio-card::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    background: #2C3E50;
+    border-radius: 11px;
+    z-index: -1;
+}
+
+@keyframes rotate {
+    100% { transform: rotate(360deg); }
+}
+
+.user-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--secondary-color);
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    15% { transform: scale(1.1); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.15); }
+    60% { transform: scale(1); }
+}
+
+/* Controles Carousel */
+.custom-control {
+    width: 50px;
+    height: 50px;
+    background: var(--secondary-color);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+}
+.carousel-control-prev { left: -60px; }
+.carousel-control-next { right: -60px; }
+
+/* Contacto Hover */
+.contact-info-card:hover {
+    transform: scale(1.02);
+    border-left: 10px solid var(--accent-color);
+    transition: 0.3s;
+}
+
+/* Colores auxiliares */
+.text-primary-color { color: var(--primary-color); }
+.text-secondary-color { color: var(--secondary-color); }
